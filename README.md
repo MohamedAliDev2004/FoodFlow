@@ -1,7 +1,7 @@
 # 🍔 FoodFlow
 FoodFlow is a comprehensive Flutter application built to demonstrate mastery in API integration and mobile development—from zero to hero. Developed as part of the Ritschsonic series, this project focuses on building a modern, production-ready food delivery application.
 
-🛠 Tech Stack
+## 🛠 Tech Stack
 Framework: Flutter
 
 Language: Dart
@@ -16,7 +16,7 @@ Data Persistence: Local Storage for persistent user sessions
 
 Architecture: Modular, scalable, and clean folder structure
 
-🚀 Key Features
+## 🚀 Key Features
 Full Authentication Cycle: Secure login, signup, and logout workflows.
 
 Token-Based Auth: Efficient handling of authentication tokens and auto-login functionality via local storage.
