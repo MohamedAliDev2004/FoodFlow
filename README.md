@@ -1,36 +1,33 @@
-# 🍔 Huungry App
+# 🍔 FoodFlow
+FoodFlow is a comprehensive Flutter application built to demonstrate mastery in API integration and mobile development—from zero to hero. Developed as part of the Ritschsonic series, this project focuses on building a modern, production-ready food delivery application.
 
-Huungry ? Yes Let's Eat!,  is a Flutter application built to teach beginners how to work with APIs in Flutter — from zero to hero.
+🛠 Tech Stack
+Framework: Flutter
 
-It’s part of the Ritschsonic YouTube series, where we build a modern food delivery app from scratch, focusing on:
+Language: Dart
 
-🔹 API integration (GET, POST, Headers, Tokens, Query Params)
+State Management: (Bloc )
 
-🔹 Clean and scalable folder structure
+API Integration: Dio
 
-🔹 Authentication (Login, Signup, Logout, Auto Login)
+Authentication: JWT-based Authentication (Login, Signup, Logout, and Auto Login)
 
-🔹 State management and network error handling
+Data Persistence: Local Storage for persistent user sessions
 
-🔹 Responsive UI and reusable widgets
+Architecture: Modular, scalable, and clean folder structure
 
-🔹 Real-world logic like Profile Update & Product Fetching
+🚀 Key Features
+Full Authentication Cycle: Secure login, signup, and logout workflows.
 
+Token-Based Auth: Efficient handling of authentication tokens and auto-login functionality via local storage.
 
-# 🚀 Features :
+Dynamic Data: Real-time fetching and displaying of food products and menu items.
 
-✅ Login / Signup using real API calls
+User Profile: Interactive profile view with update capabilities.
 
-🔐 Token-based Authentication
+Scalable Architecture: Designed with modularity for maintainability and scalability.
 
-🧠 Auto Login with local storage
+Robust Error Handling: Professional network and state management error handling.
 
-👤 Profile View & Update
+Responsive UI: High-quality, responsive design utilizing reusable Flutter widgets.
 
-🍕 Fetching and displaying product data
-
-🏗️ Modular, scalable architecture
-
-💡 Full walkthrough for Flutter beginners
-
-🎥 Follow My Youtube Channel : Rich Sonic 
